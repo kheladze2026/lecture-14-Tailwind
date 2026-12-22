@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Main Page</title>
+  <!-- Tailwind Play CDN (ძველი style.css აქ არ არის დაკავშირებული) -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-brand: #2a7a4b;
+      --radius-card: 10px;
+    }
+    @keyframes pulse-soft {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+  </style>
+</head>
+<body class="cursor-default bg-gray-100 p-5 font-[Arial,sans-serif]">
+
+  <!-- Mobile-first ნიშნავს, რომ ჯერ პატარა ეკრანის სტილი იწერება, შემდეგ კი md: და lg: პრეფიქსებით დიდი ეკრანებისთვის ემატება. -->
+  <!-- ფოკუსის სტილი არ უნდა ამოვიღოთ, რადგან კლავიატურით მომხმარებელი ვერ დაინახავს, რომელ ელემენტზე დგას. -->
+  <!-- Tailwind-ზე გადავიტანე განლაგება, ბარათები, სათაური და ღილაკები. ჩვეულებრივ CSS-ში დავტოვე @keyframes ანიმაცია, რადგან მისი შუალედური კადრები ასე უფრო გასაგებად იწერება. -->
+
+  <h1 class="text-3xl font-bold text-center mb-6">Game Gallery</h1>
+
+  <nav class="flex flex-col md:flex-row items-center justify-center gap-4 mb-4">
+    <a href="#heroes" class="cursor-pointer text-brand font-bold">Heroes</a>
+    <a href="#childhood" class="cursor-pointer text-brand font-bold">Childhood</a>
+    <a href="#vehicles" class="cursor-pointer text-brand font-bold">Vehicles</a>
+  </nav>
+
+  <p class="hidden md:block text-center mb-4">Choose your world</p>
+
+  <div class="flex justify-center gap-4 mb-8">
+    <button class="cursor-pointer px-5 py-3 rounded-card bg-brand text-white font-semibold animate-[pulse-soft_2s_infinite] hover:bg-green-900 focus:ring-4 focus:ring-green-300 disabled:opacity-50 disabled:cursor-not-allowed disabled:animate-none disabled:hover:bg-brand">
+      Explore
+    </button>
+    <button disabled class="cursor-pointer px-5 py-3 rounded-card bg-brand text-white font-semibold animate-[pulse-soft_2s_infinite] hover:bg-green-900 focus:ring-4 focus:ring-green-300 disabled:opacity-50 disabled:cursor-not-allowed disabled:animate-none disabled:hover:bg-brand">
+      Coming soon
+    </button>
+  </div>
+
+  <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-4xl mx-auto items-start">
+
+    <section class="col-span-full text-center">
+      <h2 class="text-2xl font-bold mb-2">Place where magic comes to life</h2>
+      <div>
+        <p class="text-lg text-gray-700">It is impossible to fit every world into a single space—which is precisely why it remains so unexplored and full of surprises. That is why we offer you a selection tailored specifically to you.</p>
+      </div>
+    </section>
+
+    <article id="heroes" class="group p-4 bg-white border border-gray-200 rounded-xl shadow-md space-y-3 transition hover:-translate-y-1">
+      <img class="w-full h-70 object-cover rounded-lg" src="photo gameplay/1669816.jpg" alt="Photo 1">
+      <h2 class="text-xl font-bold group-hover:text-brand">Superhero World <span class="inline-block transition group-hover:translate-x-1">→</span></h2>
+      <p>Who You Are or Wanna Be: 
+        <br>Start as yourself or shape an identity that matches who you want to become in this brick world.</p>
+      <details>
+        <summary class="cursor-pointer text-brand font-bold">Show more</summary>
+        <p>Not Just for Playing: <br>The world doesn't just sit there waiting to be played through—your actions leave real structural marks on it.</p>
+      </details>
+    </article>
+
+    <article class="group p-4 bg-white border border-gray-200 rounded-xl shadow-md space-y-3 transition hover:-translate-y-1">
+      <img class="w-full h-70 object-cover rounded-lg" src="photo gameplay/3007365.jpg" alt="Photo 2">
+      <h2 class="text-xl font-bold group-hover:text-brand">Fantasy World <span class="inline-block transition group-hover:translate-x-1">→</span></h2>
+      <p>Build, break, and rebuild terrain, structures, and spaces so the world itself shifts because of what you do.</p>
+      <details>
+        <summary class="cursor-pointer text-brand font-bold">Show more</summary>
+        <p>Identity: <br>
+          Step in as yourself—or build whoever you want to become.</p>
+      </details>
+    </article>
+
+    <article class="group p-4 bg-white border border-gray-200 rounded-xl shadow-md space-y-3 transition hover:-translate-y-1">
+      <img class="w-full h-70 object-cover rounded-lg" src="photo gameplay/a5ae5c03dd0286c405c0611f63e3d5d1.jpg" alt="Photo 3">
+      <h2 class="text-xl font-bold group-hover:text-brand">Lego World <span class="inline-block transition group-hover:translate-x-1">→</span></h2>
+      <p>You aren't just playing a level—you're reshaping a living brick world. Don't stop; keep moving for more power.</p>
+      <details>
+        <summary class="cursor-pointer text-brand font-bold">Show more</summary>
+        <p>Tear down, rebuild, and alter the landscape so the world itself changes with every choice you make.</p>
+      </details>
+    </article>
+
+    <section class="col-span-full text-center">
+      <h2 class="text-2xl font-bold mb-2">Place where you won't be left alone</h2>
+      <p class="text-lg text-gray-700">A space where friendship overcomes every difficulty and obstacle... 
+        the journey you take together forges a stronger bond between you and your characters.</p>
+    </section>
+
+    <article id="childhood" class="group p-4 bg-white border border-gray-200 rounded-xl shadow-md space-y-3 transition hover:-translate-y-1">
+      <img class="w-full h-70 object-cover rounded-lg" src="photo gameplay/images.jpg" alt="Photo 4">
+      <h2 class="text-xl font-bold group-hover:text-brand">Childhood <span class="inline-block transition group-hover:translate-x-1">→</span></h2>
+      <p>They say growing up happens fast, but in this room, time stands still. Two controllers, a pile of endless possibilities, and a glowing window into tomorrow. </p>
+      <details>
+        <summary class="cursor-pointer text-brand font-bold">Show more</summary>
+        <p>This isn't just a game—it's where we turn our wild ideas into real memories.</p>
+      </details>
+    </article>
+
+    <article class="group p-4 bg-white border border-gray-200 rounded-xl shadow-md space-y-3 transition hover:-translate-y-1">
+      <img class="w-full h-70 object-cover rounded-lg" src="photo gameplay/d9dd40ea-0dcf-4f28-a597-feb8e7be49d8.jpg" alt="Photo 5">
+      <h2 class="text-xl font-bold group-hover:text-brand">Playing as a duo <span class="inline-block transition group-hover:translate-x-1">→</span></h2>
+      <p>One idea is great, but two ideas combined? That’s where the magic happens. Find your partner, stand back-to-back, and continue the game.</p>
+      <details>
+        <summary class="cursor-pointer text-brand font-bold">Show more</summary>
+        <p>Standing side-by-side with your partner-in-crime, blueprints in hand, 
+        the world isn't just something you live in—it's something you create together, one piece at a time.</p>
+      </details>
+    </article>
+
+    <article class="group p-4 bg-white border border-gray-200 rounded-xl shadow-md space-y-3 transition hover:-translate-y-1">
+      <img class="w-full h-70 object-cover rounded-lg" src="photo gameplay/VideoGame_web.jpg" alt="Photo 6">
+      <h2 class="text-xl font-bold group-hover:text-brand">Adventure World <span class="inline-block transition group-hover:translate-x-1">→</span></h2>
+      <p>Step Into the World and spend time in search of adventure.
+      From lush forests to towering robotic beasts, non-stop action is just a play away.</p>
+      <details>
+        <summary class="cursor-pointer text-brand font-bold">Show more</summary>
+        <p> Team up with friends, master powerful weapons, and conquer wild frontier challenges together.</p>
+      </details>
+    </article>
+
+    <section class="col-span-full text-center">
+      <h2 class="text-2xl font-bold mb-2">Choice tailored to you. Maneuverability, speed, durability.</h2>
+      <p class="text-lg text-gray-700">To command the sky as a pilot, own the road in a fast car, or roll over any terrain in a tank—each one calls to a man's hunger for control, speed, and unstoppable power.</p>
+    </section>
+
+    <article id="vehicles" class="group p-4 bg-white border border-gray-200 rounded-xl shadow-md space-y-3 transition hover:-translate-y-1">
+      <img class="w-full h-70 object-cover rounded-lg" src="photo gameplay 2/download.jpg" alt="Photo 7">
+      <h2 class="text-xl font-bold group-hover:text-brand">Aerial World <span class="inline-block transition group-hover:translate-x-1">→</span></h2>
+      <p>Skim wave tops to stay under deck guns, strafe exposed positions, and peel away before heavy support arrives.</p>
+      <details>
+        <summary class="cursor-pointer text-brand font-bold">Show more</summary>
+        <p>Strong crosswinds, fog banks, and mountain downdrafts can turn a routine run into a survival 
+        test—and can also be used to slip away from enemies.</p>
+      </details>
+    </article>
+
+    <article class="group p-4 bg-white border border-gray-200 rounded-xl shadow-md space-y-3 transition hover:-translate-y-1">
+      <img class="w-full h-70 object-cover rounded-lg" src="photo gameplay 2/superhero-car-vintage-style_23-2151636167.avif" alt="Photo 8">
+      <h2 class="text-xl font-bold group-hover:text-brand">Race and Victory <span class="inline-block transition group-hover:translate-x-1">→</span></h2>
+      <p>Free street runner and survivor—outpace roadblocks, weave through city traffic, or launch surprise runs across the map.</p>
+      <details>
+        <summary class="cursor-pointer text-brand font-bold">Show more</summary>
+        <p>Raw launch speed, sharp cornering in slick conditions, and aggressive street presence built for fast escapes and chaotic chases.</p>
+      </details>
+    </article>
+
+    <article class="group p-4 bg-white border border-gray-200 rounded-xl shadow-md space-y-3 transition hover:-translate-y-1">
+      <img class="w-full h-70 object-cover rounded-lg" src="photo gameplay 2/aqffk7k0coub1.jpg" alt="Photo 9">
+      <h2 class="text-xl font-bold group-hover:text-brand">World of Tanks <span class="inline-block transition group-hover:translate-x-1">→</span></h2>
+      <p>Free-roam brawler and survivor—push hot zones, ambush convoys, or hold defensible ground on your own terms.</p>
+      <details>
+        <summary class="cursor-pointer text-brand font-bold">Show more</summary>
+        <p>Heavy front armor and hard-hitting shots made to endure prolonged fights and chaotic skirmishes.</p>
+      </details>
+    </article>
+
+    <section class="col-span-full text-center">
+      <h2 class="text-2xl font-bold mb-2">Find your world</h2>
+      <p class="text-lg text-gray-700">Pick an adventure and start playing.</p>
+    </section>
+
+  </main>
+
+</body>
+</html>
